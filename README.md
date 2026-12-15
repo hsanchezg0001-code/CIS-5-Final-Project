@@ -17,4 +17,4 @@ This C++ program collects three security incident records (name, severity level 
 Paste your terminal output from running `.\final.exe` here after testing.
 
 ## Demo Video Link
-*Demo video link:* Paste your Google Drive or YouTube demo video link here (make sure viewing permissions are enabled).
+*my link:* https://youtu.be/6OHwQZzyUD8
